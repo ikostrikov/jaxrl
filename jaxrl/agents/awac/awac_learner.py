@@ -30,7 +30,7 @@ def _update_jit(
                                                 None,
                                                 batch,
                                                 discount,
-                                                soft_critic=False)
+                                                backup_entropy=False)
     if update_target:
         new_target_critic = sac_critic.target_update(new_critic, target_critic,
                                                      tau)
